@@ -61,8 +61,8 @@ function handleOperator(nextOperator) {
       showError('Cannot divide by zero');
       return;
     }
-    state.currentInput = String(result);
-    state.firstOperand = result;
+    state.currentInput = String(round(result));
+    state.firstOperand = round(result);
   }
   state.waitingForSecondOperand = true;
   state.operator = nextOperator;
